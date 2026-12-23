@@ -119,20 +119,17 @@ School and college management: admissions, fees, payroll, exams, timetable. Gemi
   <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,kubernetes,aws,gcp,nginx,linux,git&perline=10" />
 </p>
 
-**Integrations:** ZATCA Phase 2 · FBR · Odoo · Moyasar · Stripe · ZKTeco and BioTime · HL7 v2 · ASTM · DICOM · WhatsApp
+**Integrations:** ZATCA Phase 2 · FBR · Odoo · Moyasar · Stripe · ZKTeco and BioTime · HL7 v2 · ASTM · DICOM · WhatsApp<br/>
 **AI:** Claude API · MCP servers · RAG · LangChain · local LLMs · Gemini
 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=inaat&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=inaat&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=inaat&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=inaat&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=inaat&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ## 🤝 Let's work together
