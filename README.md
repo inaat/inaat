@@ -30,19 +30,9 @@
 
 ## 👨‍💻 About me
 
-```js
-const inayat = {
-  role:        "Senior Software Engineer @ Injazat Software",
-  location:    "Jeddah, Saudi Arabia 🇸🇦",
-  nationality: "Pakistani 🇵🇰 (valid iqama, transferable)",
-  experience:  "8 years (the last 3 in Saudi Arabia)",
-  builds:      ["HR and payroll SaaS", "ERP", "POS", "e-invoicing", "lab and hospital systems"],
-  ai:          ["Claude API", "MCP servers", "RAG", "local LLMs"],
-  languages:   ["English", "Urdu", "Arabic (basic)"],
-  certified:   "Saudi Council of Engineers, Specialist (Software), no. 1148788",
-  available:   "5 February 2027",
-};
-```
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="About Inayat Ullah"/>
+</p>
 
 ## 💼 Experience
 
