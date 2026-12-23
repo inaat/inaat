@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono{font-family:'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace;font-size:15px}
+    .sans{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .k{fill:#c084fc}.p{fill:#7dd3fc}.s{fill:#a5f3a0}.c{fill:#64748b}.w{fill:#e2e8f0}.o{fill:#fbbf24}
+    .line{opacity:0;animation:in .5s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:translateX(0)}}
+    .card{opacity:0;animation:pop .6s cubic-bezier(.2,1.4,.4,1) forwards}
+    @keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+    .cursor{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .border{stroke-dasharray:2700;stroke-dashoffset:2700;animation:draw 2.2s ease-out forwards}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .pulse{animation:pulse 2s ease-in-out infinite}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+    .num{font-weight:700;font-size:26px}
+    .lbl{font-size:12px;fill:#94a3b8}
+  </style>
+
+  <rect x="4" y="4" width="872" height="462" rx="16" fill="url(#bg)"/>
+  <rect class="border" x="4" y="4" width="872" height="462" rx="16" fill="none" stroke="url(#glow)" stroke-width="2.5"/>
+
+  <!-- window bar -->
+  <circle cx="30" cy="30" r="6" fill="#f87171"/>
+  <circle cx="50" cy="30" r="6" fill="#fbbf24"/>
+  <circle cx="70" cy="30" r="6" fill="#34d399"/>
+  <text x="300" y="35" class="mono c" text-anchor="middle" style="font-size:13px">~/inayat/about_me.js</text>
+  <circle class="pulse" cx="560" cy="30" r="5" fill="#34d399"/>
+  <text x="572" y="35" class="sans" style="font-size:12px" fill="#34d399">open to work</text>
+  <line x1="4" y1="52" x2="876" y2="52" stroke="#1e293b"/>
+
+  <!-- code -->
+  <g class="mono" xml:space="preserve">
+    <text x="28" y="84"  class="line" style="animation-delay:.3s"><tspan class="k">const</tspan><tspan class="w"> inayat = {</tspan></text>
+    <text x="56" y="112" class="line" style="animation-delay:.6s"><tspan class="p">role</tspan><tspan class="w">: </tspan><tspan class="s">"Senior Software Engineer"</tspan><tspan class="w">,</tspan></text>
+    <text x="56" y="140" class="line" style="animation-delay:.9s"><tspan class="p">company</tspan><tspan class="w">: </tspan><tspan class="s">"Injazat Software"</tspan><tspan class="w">,</tspan></text>
+    <text x="56" y="168" class="line" style="animation-delay:1.2s"><tspan class="p">location</tspan><tspan class="w">: </tspan><tspan class="s">"Jeddah, Saudi Arabia"</tspan><tspan class="w">,</tspan></text>
+    <text x="56" y="196" class="line" style="animation-delay:1.5s"><tspan class="p">experience</tspan><tspan class="w">: </tspan><tspan class="o">8</tspan><tspan class="w">, </tspan><tspan class="c">// years, last 3 in KSA</tspan></text>
+    <text x="56" y="224" class="line" style="animation-delay:1.8s"><tspan class="p">builds</tspan><tspan class="w">: [</tspan><tspan class="s">"HR &amp; Payroll"</tspan><tspan class="w">, </tspan><tspan class="s">"ERP"</tspan><tspan class="w">, </tspan><tspan class="s">"POS"</tspan><tspan class="w">,</tspan></text>
+    <text x="137" y="252" class="line" style="animation-delay:2.1s"><tspan class="s">"ZATCA e-invoicing"</tspan><tspan class="w">, </tspan><tspan class="s">"Lab systems"</tspan><tspan class="w">],</tspan></text>
+    <text x="56" y="280" class="line" style="animation-delay:2.4s"><tspan class="p">ai</tspan><tspan class="w">: [</tspan><tspan class="s">"Claude"</tspan><tspan class="w">, </tspan><tspan class="s">"MCP"</tspan><tspan class="w">, </tspan><tspan class="s">"RAG"</tspan><tspan class="w">, </tspan><tspan class="s">"Local LLMs"</tspan><tspan class="w">],</tspan></text>
+    <text x="56" y="308" class="line" style="animation-delay:2.7s"><tspan class="p">speaks</tspan><tspan class="w">: [</tspan><tspan class="s">"English"</tspan><tspan class="w">, </tspan><tspan class="s">"Urdu"</tspan><tspan class="w">, </tspan><tspan class="s">"Arabic"</tspan><tspan class="w">],</tspan></text>
+    <text x="56" y="336" class="line" style="animation-delay:3.0s"><tspan class="p">iqama</tspan><tspan class="w">: </tspan><tspan class="s">"valid, transferable"</tspan><tspan class="w">,</tspan></text>
+    <text x="56" y="364" class="line" style="animation-delay:3.3s"><tspan class="p">available</tspan><tspan class="w">: </tspan><tspan class="s">"5 Feb 2027"</tspan><tspan class="w">,</tspan></text>
+    <text x="28" y="392" class="line" style="animation-delay:3.6s"><tspan class="w">};</tspan></text>
+    <text x="28" y="430" class="line" style="animation-delay:3.9s"><tspan class="o">❯ </tspan><tspan class="w">inayat.hire()</tspan><tspan class="cursor w">▌</tspan></text>
+  </g>
+
+  <!-- stat cards -->
+  <g class="sans">
+    <g class="card" style="animation-delay:1.0s;transform-origin:660px 118px">
+      <rect x="560" y="76" width="300" height="84" rx="12" fill="#1e293b" stroke="#22d3ee" stroke-opacity=".5"/>
+      <text x="584" y="114" class="num" fill="#22d3ee">8 years</text>
+      <text x="584" y="140" class="lbl">building business software</text>
+    </g>
+    <g class="card" style="animation-delay:1.6s;transform-origin:660px 214px">
+      <rect x="560" y="172" width="300" height="84" rx="12" fill="#1e293b" stroke="#818cf8" stroke-opacity=".5"/>
+      <text x="584" y="210" class="num" fill="#818cf8">~1M records</text>
+      <text x="584" y="236" class="lbl">employees in one HR client</text>
+    </g>
+    <g class="card" style="animation-delay:2.2s;transform-origin:660px 310px">
+      <rect x="560" y="268" width="300" height="84" rx="12" fill="#1e293b" stroke="#f472b6" stroke-opacity=".5"/>
+      <text x="584" y="306" class="num" fill="#f472b6">5 countries</text>
+      <text x="584" y="332" class="lbl">restaurant POS in production</text>
+    </g>
+    <g class="card" style="animation-delay:2.8s;transform-origin:660px 406px">
+      <rect x="560" y="364" width="300" height="84" rx="12" fill="#1e293b" stroke="#34d399" stroke-opacity=".5"/>
+      <text x="584" y="402" class="num" fill="#34d399">50+ projects</text>
+      <text x="584" y="428" class="lbl">websites and mobile apps delivered</text>
+    </g>
+  </g>
+</svg>
